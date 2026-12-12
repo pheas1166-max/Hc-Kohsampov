@@ -230,7 +230,7 @@ nav button.on{color:var(--red);font-weight:700}
 .sheet .pl>span{display:flex;align-items:baseline;gap:1mm}
 .sheet .pl .g1{flex:1}
 .sheet .d{color:var(--fill);flex:1;border-bottom:.8px dotted var(--ln);min-width:6mm;padding:0 1mm;overflow:hidden;white-space:nowrap;font-weight:700;min-height:1.2em}
-.sheet .w6{flex:0 0 9mm}.sheet .w10{flex:0 0 12mm}.sheet .w17{flex:0 0 22mm}.sheet .w13{flex:0 0 14mm}.sheet .vs{font-size:9pt;gap:2mm}.sheet .vs .g2{flex:1 1 0;min-width:0;display:flex;align-items:baseline;gap:1mm}.sheet .vs>span{flex:1 1 0;min-width:0;overflow:hidden}.sheet .vs>.vh{flex:none}.sheet .vs>.vb{flex-grow:1.35}.sheet .vs .d{min-width:5mm;text-align:center;padding:0 .5mm}
+.sheet .w6{flex:0 0 9mm}.sheet .w10{flex:0 0 12mm}.sheet .w17{flex:0 0 22mm}.sheet .w13{flex:0 0 14mm}.sheet .vs{font-size:9pt;gap:2mm}.sheet .vs .g2{flex:1 1 0;min-width:0;display:flex;align-items:baseline;gap:1mm}.sheet .v1{font-size:8.3pt;gap:1.4mm}.sheet .v1 .g2{gap:.5mm;overflow:hidden}.sheet .v1 .b{flex-grow:1.25}.sheet .v1 .d{padding:0}.sheet .vs>span{flex:1 1 0;min-width:0;overflow:hidden}.sheet .vs>.vh{flex:none}.sheet .vs>.vb{flex-grow:1.35}.sheet .vs .d{min-width:5mm;text-align:center;padding:0 .5mm}
 .sheet{--fill:#0026c9;--ln:#5a74d8}
 .sheet .bx{color:var(--fill);display:inline-block;width:3.2mm;height:3.2mm;border:.8px solid var(--ln);vertical-align:-.4mm;text-align:center;font:700 8pt/3mm sans-serif;margin:0 .6mm}
 .sheet table.pt{width:100%;border-collapse:collapse;margin-top:2mm;table-layout:fixed}
@@ -367,8 +367,7 @@ const copyHTML=(o,tag)=>{const M=o.meds||[];
  <div class="pl"><span class="g1">ឈ្មោះអ្នកជំងឺ:${D(o.name)}</span><span>អាយុ:${D(o.age,'w10')}</span><span>ភេទ: ស្រី${rb(o,'sex','ស្រី')} ប្រុស${rb(o,'sex','ប្រុស')}</span><span>ចុះសហគមន៍${bx(o.community)}</span></div>
  <div class="pl"><span class="g1">អាសយដ្ឋាន:${D(o.addr)}</span></div>
  <div class="pl"><span class="g1">លេខប័ណ្ណសុខភាព:${D(o.card)}</span><span>កាលបរិច្ឆេទ:${D(kmDate(o.date),'w17')}</span><span>ទម្ងន់:${D(o.wt,'w6')}</span><span>កំពស់:${D(o.ht,'w6')}</span></div>
- <div class="pl vs"><span class="vh">សញ្ញាជីវិត:</span><span class="g2">ជីពចរ${D(o.pulse)}/នាទី</span><span class="g2">ចង្វាក់ដង្ហើម${D(o.resp)}/នាទី</span></div>
- <div class="pl vs"><span class="vh" style="visibility:hidden">សញ្ញាជីវិត:</span><span class="g2">សម្ពាធឈាម${D(o.bp)}mmHg</span><span class="g2">សីតុណ្ហភាព${D(o.temp)}°C</span></div>
+ <div class="pl vs v1"><span class="vh">សញ្ញាជីវិត:</span><span class="g2 a">ជីពចរ${D(o.pulse)}/នាទី</span><span class="g2 a">ចង្វាក់ដង្ហើម${D(o.resp)}/នាទី</span><span class="g2 b">សម្ពាធឈាម${D(o.bp)}mmHg</span><span class="g2 a">សីតុណ្ហភាព${D(o.temp)}°C</span></div>
  <table class="pt"><colgroup><col style="width:28mm"><col style="width:23mm"><col></colgroup>
  <tr><td rowspan="4" style="vertical-align:middle;text-align:center">ផ្នែកពិគ្រោះជំងឺក្រៅ<br>${bx(o.opd)}</td><td rowspan="2">ករណី:${rb(o,'case','ចាស់')}ចាស់<br>${rb(o,'case','ថ្មី')}ថ្មី</td><td><div class="ln">រោគសញ្ញា:${D(o.sym)}</div></td></tr>
  <tr><td><div class="ln">រោគវិនិច្ឆ័យ:${D(o.dx)}</div></td></tr>
